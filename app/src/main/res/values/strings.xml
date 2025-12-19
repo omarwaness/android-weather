@@ -1,0 +1,24 @@
+<resources>
+    <string name="app_name">weather-app-project</string>
+    <string name="sign_up_title">"Hello! Sign up to get started "</string>
+    <string name="enter_email">Enter your email</string>
+    <string name="enter_password">Enter your password</string>
+    <string name="signup_button">Sign up</string>
+    <string name="go_to_login">Existing user? sign in</string>
+    <string name="login_title">Welcome back! Happy to see you, Again!</string>
+    <string name="login_button">Login</string>
+    <string name="go_to_signup">Don\'t have an account? Sign up</string>
+    <string name="home_title">Manage Locations</string>
+    <string name="searchbar">Add a new city...</string>
+    <string name="details_title">Weather Data</string>
+    <string name="weather_icon_description">Current weather condition icon</string>
+    <string name="detail_icon_description">Icon for weather detail</string>
+    <string name="sunrise_icon_description">Sunrise icon</string>
+    <string name="sunset_icon_description">Sunset icon</string>
+    <string name="sunrise">Sunrise</string>
+    <string name="sunset">Sunset</string>
+    <string name="location">Location</string>
+    <string name="forecase_btn">Forecast</string>
+    <string name="history_btn">History</string>
+    <string name="forecast_title">Forecast</string>
+</resources>
